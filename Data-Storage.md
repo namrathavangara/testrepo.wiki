@@ -12,12 +12,24 @@ S3
 * Single object operations are atomic
 
 Storage Classes 
- - Standard
- - intelligent tiering
- - Standard IA
- - Infrequent Access IA
- - One Zone Infrequent Access
- - 
+Standard
+- Used for high availability and high performance and throughput
+- faster retrieval always available
+- used for content delivery, gaming and mobile application and big data analytics
+Intelligent Tiering
+- This is used when we aren't sure about the access patterns of the objects
+- Any object which isn't used in 30 days will be moved to infrequent access
+- if the object in infrequent tier is accessed then it is moved to frequent access tier
+- no charges for access tier changes
+- no latency for in frequent access
+- small fee for access monitoring
+Standard IA
+- 
+Infrequent Access IA
+One Zone Infrequent Access
+Glacier
+Glacier Deep Archive
+
 Glacier
 * Archival service
 * Is integrated into S3 for lifecycle management
